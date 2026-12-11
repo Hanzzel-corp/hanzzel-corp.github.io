@@ -73,8 +73,11 @@
 ## Independent fundraising
 - Camino Cuaternario — separate fundraising initiative, goal 500,000 USD; current progress is published separately: https://hanzzel-corp.github.io/camino-cuaternario/
 
+## Experimental cybersecurity
+- [Hanzzel Post-Quantum Antivirus](https://hanzzel-corp.github.io/antivirus/): bilingual research prototype; local simulated threat recognition, experimental post-quantum channel, product integration and real-world efficacy not validated. No download or commercial product available.
+
 ## Interpretation and status
-- This index lists public repositories only; private repositories and unpublished projects are intentionally excluded.
+- This index lists public repositories and public project presentations only; private source repositories and unpublished research remain excluded.
 - A public repository indicates accessible code or documentation, not independent validation, peer review, or a solution to an open mathematical problem.
 - Treat repository READMEs, source code, releases and DOI records as primary evidence for each project's actual scope and status.
 - NCT is presented as independent exploratory mathematical and computational research, not as independently validated physics.
