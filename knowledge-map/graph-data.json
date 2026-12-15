@@ -1,0 +1,592 @@
+{
+  "version": "2.0",
+  "date": "2026-12-15",
+  "groups": [
+    [
+      "identity",
+      "Identidad y colaboración",
+      "Identity & collaboration",
+      "#8098b7"
+    ],
+    [
+      "research",
+      "Investigación",
+      "Research",
+      "#a9a0d9"
+    ],
+    [
+      "software",
+      "Software",
+      "Software",
+      "#7cb5a3"
+    ],
+    [
+      "engineering",
+      "Ingeniería y registros",
+      "Engineering & records",
+      "#d5ab78"
+    ],
+    [
+      "store",
+      "Productos editoriales",
+      "Editorial products",
+      "#bda5b5"
+    ]
+  ],
+  "nodes": [
+    [
+      "hanzzel",
+      "identity",
+      "Hanzzel Corp",
+      "Hanzzel Corp",
+      "/",
+      "/en/",
+      "Organización y portfolio público.",
+      "Organization and public portfolio."
+    ],
+    [
+      "jose",
+      "identity",
+      "José Pablo Zamora",
+      "José Pablo Zamora",
+      "https://orcid.org/0009-0005-3584-1779",
+      "https://orcid.org/0009-0005-3584-1779",
+      "Perfil público de autor e investigador.",
+      "Public author and researcher profile."
+    ],
+    [
+      "research",
+      "identity",
+      "Directorio de investigación",
+      "Research directory",
+      "/research/",
+      "/en/research/",
+      "Índice público de proyectos y experimentos.",
+      "Public index of projects and experiments."
+    ],
+    [
+      "partnerships",
+      "identity",
+      "Alianzas estratégicas",
+      "Strategic partnerships",
+      "/partnerships/",
+      "/en/partnerships/",
+      "Propuesta de pilotos y colaboración; no oferta de inversión.",
+      "Pilot and collaboration invitation; not an investment offer."
+    ],
+    [
+      "camino",
+      "identity",
+      "Camino Cuaternario",
+      "Camino Cuaternario",
+      "/camino-cuaternario/",
+      "/camino-cuaternario/en/",
+      "Iniciativa de recaudación separada.",
+      "Separate fundraising initiative."
+    ],
+    [
+      "dossiers",
+      "research",
+      "NCT Dossiers",
+      "NCT Dossiers",
+      "/research/nct-dossiers/",
+      "/en/research/nct-dossiers/",
+      "Resúmenes ejecutivos, no libros completos.",
+      "Executive summaries, not complete books."
+    ],
+    [
+      "depth",
+      "research",
+      "NCT Depth Motif",
+      "NCT Depth Motif",
+      "/research/nct-depth-motif/",
+      "/en/research/nct-depth-motif/",
+      "Experimento RGB-D; resultados reportados.",
+      "RGB-D experiment; reported results."
+    ],
+    [
+      "quinta",
+      "research",
+      "Dossier Quinta Fuerza",
+      "Fifth Force dossier",
+      "https://github.com/Hanzzel-corp/nct-dossiers/blob/main/La_Quinta_Fuerza_Dossier.pdf",
+      "https://github.com/Hanzzel-corp/nct-dossiers/blob/main/La_Quinta_Fuerza_Dossier.pdf",
+      "Hipótesis de investigación; no validación externa.",
+      "Research hypothesis; no external validation."
+    ],
+    [
+      "gestacion",
+      "research",
+      "Gestación NCT",
+      "NCT origins",
+      "https://github.com/Hanzzel-corp/nct-dossiers/blob/main/NCT_La_gestacion_Dossier.pdf",
+      "https://github.com/Hanzzel-corp/nct-dossiers/blob/main/NCT_La_gestacion_Dossier.pdf",
+      "Dossier de cronología y fundamentos.",
+      "Chronology and foundations dossier."
+    ],
+    [
+      "cq",
+      "research",
+      "Dossier CQ",
+      "CQ dossier",
+      "https://github.com/Hanzzel-corp/nct-dossiers/blob/main/CQ_Dossier.pdf",
+      "https://github.com/Hanzzel-corp/nct-dossiers/blob/main/CQ_Dossier.pdf",
+      "Modelo y configuración experimental.",
+      "Experimental model and configuration."
+    ],
+    [
+      "milenio",
+      "research",
+      "NCT Visual Engine",
+      "NCT Visual Engine",
+      "/research/nct-milenio-solver/",
+      "/en/research/nct-milenio-solver/",
+      "Generador simbólico y visualización; no solver cuaternario validado.",
+      "Symbolic generator and visualization; not a validated quaternary solver."
+    ],
+    [
+      "blue",
+      "software",
+      "Blue Arrow",
+      "Blue Arrow",
+      "/research/blue-arrow/",
+      "/en/research/blue-arrow/",
+      "Orquestación local con aprobación humana.",
+      "Local orchestration with human approval."
+    ],
+    [
+      "observatorio",
+      "software",
+      "Observatorio Vivo",
+      "Observatorio Vivo",
+      "/research/observatorio-vivo/",
+      "/en/research/observatorio-vivo/",
+      "Captura de señales públicas y alertas.",
+      "Public-signal collection and alerts."
+    ],
+    [
+      "sat",
+      "software",
+      "SAT Engine",
+      "SAT Engine",
+      "/research/sat-engine/",
+      "/en/research/sat-engine/",
+      "Exploración de algoritmos SAT.",
+      "Exploration of SAT algorithms."
+    ],
+    [
+      "alerta",
+      "software",
+      "AlertaTemprana",
+      "AlertaTemprana",
+      "https://github.com/Hanzzel-corp/AlertaTemprana",
+      "https://github.com/Hanzzel-corp/AlertaTemprana",
+      "Bot meteorológico y alertas.",
+      "Weather and alert bot."
+    ],
+    [
+      "nubea",
+      "software",
+      "Nubea",
+      "Nubea",
+      "https://github.com/Hanzzel-corp/nubea",
+      "https://github.com/Hanzzel-corp/nubea",
+      "Prototipo de navegador.",
+      "Browser prototype."
+    ],
+    [
+      "video",
+      "software",
+      "IA-video",
+      "AI video",
+      "https://github.com/Hanzzel-corp/IA-video",
+      "https://github.com/Hanzzel-corp/IA-video",
+      "Prototipo de generación de video.",
+      "Video-generation prototype."
+    ],
+    [
+      "video-bot",
+      "software",
+      "Telegram AI Video Bot",
+      "Telegram AI Video Bot",
+      "https://github.com/Hanzzel-corp/telegram-ai-video-bot",
+      "https://github.com/Hanzzel-corp/telegram-ai-video-bot",
+      "Prototipo de bot de video.",
+      "Video bot prototype."
+    ],
+    [
+      "antivirus",
+      "engineering",
+      "Antivirus poscuántico",
+      "Post-quantum antivirus",
+      "/antivirus/",
+      "/antivirus/",
+      "Prototipo experimental; no protección real validada.",
+      "Experimental prototype; no validated real-world protection."
+    ],
+    [
+      "laptop",
+      "engineering",
+      "Laptop modular",
+      "Modular laptop",
+      "https://github.com/Hanzzel-corp/hanzzel-modular-laptop",
+      "https://github.com/Hanzzel-corp/hanzzel-modular-laptop",
+      "Ingeniería conceptual, sin prototipo físico confirmado.",
+      "Conceptual engineering, no confirmed physical prototype."
+    ],
+    [
+      "doi-blue",
+      "engineering",
+      "DOI Blue Arrow",
+      "Blue Arrow DOI",
+      "https://doi.org/10.5281/zenodo.20045432",
+      "https://doi.org/10.5281/zenodo.20045432",
+      "Registro público; no certificación.",
+      "Public record; not certification."
+    ],
+    [
+      "doi-depth",
+      "engineering",
+      "DOI Depth Motif",
+      "Depth Motif DOI",
+      "https://doi.org/10.5281/zenodo.20045645",
+      "https://doi.org/10.5281/zenodo.20045645",
+      "Registro público; no reproducción independiente.",
+      "Public record; not independent replication."
+    ],
+    [
+      "store",
+      "store",
+      "Hanzzel Store",
+      "Hanzzel Store",
+      "/hanzzel-store/",
+      "/hanzzel-store/en/",
+      "Catálogo de libros y consultoría.",
+      "Books and consulting catalog."
+    ],
+    [
+      "book-nct",
+      "store",
+      "Libro: Fundamentos",
+      "Book: Fundamentals",
+      "/hanzzel-store/#libros",
+      "/hanzzel-store/en/#libros",
+      "Material editorial; no implementación atribuida.",
+      "Editorial material; no implementation assigned."
+    ],
+    [
+      "book-cq",
+      "store",
+      "Libro: Curvibits",
+      "Book: Curvibits",
+      "/hanzzel-store/#libros",
+      "/hanzzel-store/en/#libros",
+      "Relación temática con dossier CQ.",
+      "Thematic relation to CQ dossier."
+    ],
+    [
+      "book-quinta",
+      "store",
+      "Libro: Quinta Fuerza",
+      "Book: Fifth Force",
+      "/hanzzel-store/#libros",
+      "/hanzzel-store/en/#libros",
+      "Relación temática con dossier Quinta Fuerza.",
+      "Thematic relation to Fifth Force dossier."
+    ],
+    [
+      "book-bot",
+      "store",
+      "Libro: Bot Telegram",
+      "Book: Telegram bot",
+      "/hanzzel-store/#libros",
+      "/hanzzel-store/en/#libros",
+      "Sin implementación de referencia confirmada.",
+      "No confirmed reference implementation."
+    ],
+    [
+      "book-sd",
+      "store",
+      "Libro: Valuación SD",
+      "Book: SD valuation",
+      "/hanzzel-store/#libros",
+      "/hanzzel-store/en/#libros",
+      "Sin software asociado confirmado.",
+      "No confirmed associated software."
+    ]
+  ],
+  "edges": [
+    [
+      "hanzzel",
+      "jose",
+      "catalog",
+      "Enlace público del ecosistema",
+      "Public ecosystem link",
+      "/"
+    ],
+    [
+      "hanzzel",
+      "research",
+      "catalog",
+      "Enlace público del ecosistema",
+      "Public ecosystem link",
+      "/"
+    ],
+    [
+      "hanzzel",
+      "store",
+      "catalog",
+      "Enlace público del ecosistema",
+      "Public ecosystem link",
+      "/"
+    ],
+    [
+      "hanzzel",
+      "camino",
+      "catalog",
+      "Enlace público del ecosistema",
+      "Public ecosystem link",
+      "/"
+    ],
+    [
+      "hanzzel",
+      "partnerships",
+      "catalog",
+      "Enlace público del ecosistema",
+      "Public ecosystem link",
+      "/"
+    ],
+    [
+      "hanzzel",
+      "antivirus",
+      "catalog",
+      "Enlace público del ecosistema",
+      "Public ecosystem link",
+      "/"
+    ],
+    [
+      "research",
+      "dossiers",
+      "catalog",
+      "Catalogado en el mapa público",
+      "Listed in public map",
+      "/knowledge-map/"
+    ],
+    [
+      "research",
+      "depth",
+      "catalog",
+      "Catalogado en el mapa público",
+      "Listed in public map",
+      "/knowledge-map/"
+    ],
+    [
+      "research",
+      "milenio",
+      "catalog",
+      "Catalogado en el mapa público",
+      "Listed in public map",
+      "/knowledge-map/"
+    ],
+    [
+      "research",
+      "blue",
+      "catalog",
+      "Catalogado en el mapa público",
+      "Listed in public map",
+      "/knowledge-map/"
+    ],
+    [
+      "research",
+      "observatorio",
+      "catalog",
+      "Catalogado en el mapa público",
+      "Listed in public map",
+      "/knowledge-map/"
+    ],
+    [
+      "research",
+      "sat",
+      "catalog",
+      "Catalogado en el mapa público",
+      "Listed in public map",
+      "/knowledge-map/"
+    ],
+    [
+      "research",
+      "alerta",
+      "catalog",
+      "Catalogado en el mapa público",
+      "Listed in public map",
+      "/knowledge-map/"
+    ],
+    [
+      "research",
+      "nubea",
+      "catalog",
+      "Catalogado en el mapa público",
+      "Listed in public map",
+      "/knowledge-map/"
+    ],
+    [
+      "research",
+      "video",
+      "catalog",
+      "Catalogado en el mapa público",
+      "Listed in public map",
+      "/knowledge-map/"
+    ],
+    [
+      "research",
+      "video-bot",
+      "catalog",
+      "Catalogado en el mapa público",
+      "Listed in public map",
+      "/knowledge-map/"
+    ],
+    [
+      "dossiers",
+      "quinta",
+      "document",
+      "Documenta / resume",
+      "Documents / summarizes",
+      "https://github.com/Hanzzel-corp/nct-dossiers"
+    ],
+    [
+      "dossiers",
+      "gestacion",
+      "document",
+      "Documenta / resume",
+      "Documents / summarizes",
+      "https://github.com/Hanzzel-corp/nct-dossiers"
+    ],
+    [
+      "dossiers",
+      "cq",
+      "document",
+      "Documenta / resume",
+      "Documents / summarizes",
+      "https://github.com/Hanzzel-corp/nct-dossiers"
+    ],
+    [
+      "quinta",
+      "depth",
+      "document",
+      "Experimento asociado según el README; no prueba de la hipótesis",
+      "Associated experiment according to README; not proof of the hypothesis",
+      "https://github.com/Hanzzel-corp/nct-dossiers"
+    ],
+    [
+      "blue",
+      "doi-blue",
+      "document",
+      "Registro DOI",
+      "DOI record",
+      "https://doi.org/10.5281/zenodo.20045432"
+    ],
+    [
+      "depth",
+      "doi-depth",
+      "document",
+      "Registro DOI",
+      "DOI record",
+      "https://doi.org/10.5281/zenodo.20045645"
+    ],
+    [
+      "store",
+      "book-nct",
+      "catalog",
+      "Material editorial ofrecido",
+      "Editorial material offered",
+      "/hanzzel-store/"
+    ],
+    [
+      "store",
+      "book-cq",
+      "catalog",
+      "Material editorial ofrecido",
+      "Editorial material offered",
+      "/hanzzel-store/"
+    ],
+    [
+      "store",
+      "book-quinta",
+      "catalog",
+      "Material editorial ofrecido",
+      "Editorial material offered",
+      "/hanzzel-store/"
+    ],
+    [
+      "store",
+      "book-bot",
+      "catalog",
+      "Material editorial ofrecido",
+      "Editorial material offered",
+      "/hanzzel-store/"
+    ],
+    [
+      "store",
+      "book-sd",
+      "catalog",
+      "Material editorial ofrecido",
+      "Editorial material offered",
+      "/hanzzel-store/"
+    ],
+    [
+      "store",
+      "antivirus",
+      "catalog",
+      "Próximo producto, no en venta",
+      "Upcoming product, not for sale",
+      "/hanzzel-store/"
+    ],
+    [
+      "book-cq",
+      "cq",
+      "theme",
+      "Tema compartido; no equivalencia documental",
+      "Shared topic; not document equivalence",
+      "/knowledge-map/"
+    ],
+    [
+      "book-quinta",
+      "quinta",
+      "theme",
+      "Tema compartido; no equivalencia documental",
+      "Shared topic; not document equivalence",
+      "/knowledge-map/"
+    ],
+    [
+      "partnerships",
+      "blue",
+      "catalog",
+      "Área presentada para colaboración",
+      "Area presented for collaboration",
+      "/partnerships/"
+    ],
+    [
+      "partnerships",
+      "antivirus",
+      "catalog",
+      "Área presentada para colaboración",
+      "Area presented for collaboration",
+      "/partnerships/"
+    ],
+    [
+      "partnerships",
+      "laptop",
+      "catalog",
+      "Área presentada para colaboración",
+      "Area presented for collaboration",
+      "/partnerships/"
+    ],
+    [
+      "partnerships",
+      "research",
+      "catalog",
+      "Área presentada para colaboración",
+      "Area presented for collaboration",
+      "/partnerships/"
+    ]
+  ]
+}
