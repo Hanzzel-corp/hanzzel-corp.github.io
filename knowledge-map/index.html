@@ -23,6 +23,19 @@
 ]}]}</script>
 <style>
 body{margin:0;background:#0b1220;color:#e8eef8;font:16px/1.65 system-ui,sans-serif}.wrap{max-width:1080px;margin:auto;padding:26px 18px 60px}a{color:#67d8e8}nav{display:flex;gap:18px;flex-wrap:wrap;border-bottom:1px solid #34445c;padding-bottom:16px}h1{font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.1;margin:44px 0 12px}h2{margin-top:40px;border-bottom:1px solid #34445c;padding-bottom:9px}.lead,.muted{color:#a8b5c8}.note{padding:14px 18px;border-left:3px solid #67d8e8;background:#67d8e810;margin:22px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:14px}.card{background:#111c30;border:1px solid #34445c;border-radius:12px;padding:16px}.card h3{margin:0 0 8px;font-size:1.05rem}.card p{margin:0 0 10px;color:#a8b5c8}.edge{padding:12px 14px;border:1px solid #34445c;border-radius:9px;margin:10px 0}.edge b{color:#67d8e8}small{color:#a8b5c8}footer{border-top:1px solid #34445c;margin-top:40px;padding-top:18px;color:#a8b5c8}
+/* Interactive map v2: preserves the crawlable directory below */
+#km-interactive{margin:28px 0 36px;padding:clamp(12px,2vw,24px);border:1px solid #34445c;border-radius:14px;background:#101b2b}
+#km-interactive h2{margin:0 0 10px}#km-interactive h3{margin:0 0 8px}
+#km-controls:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,195px),1fr));gap:12px;margin:16px 0}
+#km-controls label{display:flex;flex-direction:column;gap:4px;font-size:.85rem;color:#d6e1ef}
+#km-controls input:not([type=checkbox]),#km-controls select,#km-controls button{box-sizing:border-box;width:100%;min-height:44px;border:1px solid #62738b;border-radius:7px;padding:8px;background:#0b1220;color:#e8eef8;font:inherit}
+#km-controls .km-check{flex-direction:row;align-items:center;gap:8px}
+#km-controls input:focus-visible,#km-controls select:focus-visible,#km-controls button:focus-visible,#km-detail button:focus-visible{outline:2px solid #7cb5a3;outline-offset:3px}
+.km-legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.82rem;color:#b7c5d7;margin:12px 0}.km-legend span::before{display:inline-block;content:"";width:24px;vertical-align:middle;margin-right:6px;border-top:2px dotted #8098b7}.km-legend .km-doc::before{border-top:2px solid #7cb5a3}.km-legend .km-theme::before{border-top:2px dashed #d5ab78}
+.km-scroll{overflow-x:auto;max-width:100%;border:1px solid #34445c;border-radius:8px;background:#0b1220;padding:8px}.km-scroll svg{display:block;max-width:none;height:auto}.km-svg-node{cursor:pointer}.km-svg-node:focus{outline:none}.km-svg-node:focus rect{stroke:#fff;stroke-width:3}.km-group-label{font:600 13px system-ui,sans-serif}
+#km-detail{margin-top:14px;border:1px solid #34445c;border-radius:8px;padding:16px;overflow-wrap:anywhere}#km-detail:empty{display:none}#km-detail li{margin:8px 0}#km-detail h4{margin-bottom:6px}#km-detail ul{padding-left:20px}.km-node-link{font:inherit;color:#67d8e8;background:transparent;border:0;padding:0;cursor:pointer;text-decoration:underline}
+@media(max-width:600px){#km-controls:not([hidden]){grid-template-columns:1fr 1fr}#km-controls label:first-child,#km-controls label:nth-child(4){grid-column:1/-1}.km-scroll{padding:3px}#km-detail{padding:10px}}
+
 </style><meta property="og:site_name" content="Hanzzel Corp">
 <meta property="og:image" content="https://hanzzel-corp.github.io/og-image.png">
 <meta property="og:image:alt" content="Imagen institucional de Hanzzel Corp; software e investigación computacional independiente">
@@ -33,6 +46,23 @@ body{margin:0;background:#0b1220;color:#e8eef8;font:16px/1.65 system-ui,sans-ser
 <nav><a href="/">Portfolio</a><a href="/research/">Investigaciones</a><a href="/llms.txt">llms.txt</a><a href="/hanzzel-store/">Store</a><a href="https://hanzzel-corp.github.io/camino-cuaternario/">Camino Cuaternario</a><a href="https://github.com/Hanzzel-corp">GitHub</a><a href="https://orcid.org/0009-0005-3584-1779">ORCID</a><a href="https://hanzzel-corp.github.io/knowledge-map/" lang="es" aria-current="page">ES</a><a href="https://hanzzel-corp.github.io/en/knowledge-map/" hreflang="en" lang="en">EN</a><a href="/partnerships/">Alianzas</a></nav>
 <h1>Mapa de conocimiento</h1><p class="lead">Hanzzel Corp · José Pablo Zamora. Índice relacional para descubrir cómo se conectan las investigaciones, los experimentos, el software, las publicaciones y los productos.</p>
 <div class="note"><b>Criterio:</b> se incluyen relaciones respaldadas por repositorios, documentación o enlaces públicos. Una coincidencia temática no equivale a dependencia técnica, causalidad, validación independiente ni reproducción experimental.</div>
+<section id="km-interactive" aria-labelledby="km-title">
+<h2 id="km-title">Explorador interactivo del conocimiento</h2>
+<p class="muted">Seleccioná un nodo para explorar su descripción, conexiones y fuentes. Buscá por nombre o filtrá por área. En pantallas pequeñas, desplazá horizontalmente el gráfico o usá el selector de nodos.</p>
+<div id="km-controls" hidden>
+<label>Buscar<input id="km-search" type="search" placeholder="Ej. Blue Arrow"></label>
+<label>Área<select id="km-category"><option value="">Todas las áreas</option></select></label>
+<label>Tipo de relación<select id="km-relation"><option value="">Todas las relaciones</option></select></label>
+<label>Nodo seleccionado<select id="km-node"></select></label>
+<label class="km-check"><input type="checkbox" id="km-mode">Solo nodo y vecinos (expande los filtros de área y búsqueda)</label>
+<button type="button" id="km-reset">Restablecer vista</button></div>
+<div class="km-legend"><span>Vínculo público</span><span class="km-doc">Documentación / DOI</span><span class="km-theme">Relación temática</span></div>
+<p id="km-status" role="status" class="muted">Cargando datos del grafo…</p>
+<div class="km-scroll" tabindex="0" aria-label="Gráfico desplazable"><svg id="km-svg" role="group" aria-label="Nodos interactivos del ecosistema" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300"></svg></div>
+<div id="km-detail" aria-label="Detalle del nodo"></div>
+<p><small>Los enlaces de catálogo no implican dependencia técnica; un DOI no certifica validez científica. Datos públicos v2.0, 15/12/2026. · <a href="/knowledge-map/graph-data.json">JSON</a></small></p>
+<noscript><p>El explorador requiere JavaScript; el directorio textual completo sigue disponible a continuación.</p></noscript>
+</section>
 <h2>Identidad y fuentes</h2><div class="grid">
 <div class="card"><h3>José Pablo Zamora</h3><p>Autor e investigador independiente, con perfiles públicos enlazados desde el portfolio.</p><a href="https://orcid.org/0009-0005-3584-1779">ORCID</a> · <a href="https://www.linkedin.com/in/josepablozamora-/">LinkedIn</a></div>
 <div class="card"><h3>Hanzzel Corp</h3><p>Organización que reúne software, investigación, documentación y productos.</p><a href="https://github.com/Hanzzel-corp">GitHub</a> · <a href="/">Portfolio</a></div>
@@ -68,5 +98,5 @@ body{margin:0;background:#0b1220;color:#e8eef8;font:16px/1.65 system-ui,sans-ser
 </div>
 <h2>Iniciativa de recaudación</h2><div class="grid"><div class="card"><h3>Camino Cuaternario</h3><p>Iniciativa independiente de recaudación de fondos de Hanzzel Corp. Meta confirmada: 500.000 USD. Se mantiene separada de las categorías de investigación, software y productos.</p><a href="https://hanzzel-corp.github.io/camino-cuaternario/">Consultar Camino Cuaternario</a></div></div>
 <h2>Cómo evoluciona el mapa</h2><ol><li>Asignar identificador estable y URL canónica a cada proyecto.</li><li>Vincular afirmaciones a README, código, release, dataset, protocolo, paper o DOI.</li><li>Clasificar relaciones: implementa, evalúa, reproduce, documenta, depende de, publica o aplicación comercial.</li><li>Registrar versiones y fechas para separar estado actual de resultados históricos.</li><li>Crear páginas de conceptos NCT y conectarlas con implementaciones que realmente los utilicen.</li></ol>
-<footer><small>Mapa v1 · Elaborado a partir de los índices, fichas y repositorios públicos enlazados. No incluye proyectos privados ni afirma validación externa de las hipótesis NCT.</small></footer>
-</main></body></html>
+<footer><small>Mapa v2 · Elaborado a partir de los índices, fichas y repositorios públicos enlazados. No incluye proyectos privados ni afirma validación externa de las hipótesis NCT.</small></footer>
+</main><script src="/knowledge-map/graph.js" defer></script></body></html>
